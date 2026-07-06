@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Camera Access</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f2f2f2;
+      padding: 30px;
+    }
+
+    video {
+      width: 80%;
+      max-width: 500px;
+      border: 4px solid #007BFF;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #007BFF;
+      margin-bottom: 20px;
+    }
+
+    .error {
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Live Camera Feed</h1>
+  <video id="camera" autoplay playsinline></video>
+  <p id="errorMsg" class="error"></p>
+
+  <script>
+    const video = document.getElementById('camera');
+    const errorMsg = document.getElementById('errorMsg');
+
+    // Ask permission to access the camera
+    navigator.mediaDevices.getUserMedia({ video: true })
+      .then(stream => {
+        video.srcObject = stream;
+      })
+      .catch(err => {
+        errorMsg.textContent = 'Camera access denied or not available: ' + err.message;
+      });
+  </script>
+
+</body>
+</html>

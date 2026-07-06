@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IOB Net Banking - Home</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Times New Roman', Times, serif;
+      background-image: url('images/iob-building.jpg'); /* Background image */
+      background-size: cover; /* Covers the entire body */
+      background-position: center; /* Centers the image */
+      background-repeat: no-repeat; /* Prevents tiling */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100vh;
+      position: relative; /* For overlay positioning */
+    }
+
+    /* Semi-transparent overlay for better text readability */
+    body::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5); /* Dark overlay with 50% opacity */
+      z-index: 0;
+    }
+
+    .bank-header, .welcome-box {
+      position: relative; /* Ensures content stays above overlay */
+      z-index: 1; /* Places content above the overlay */
+    }
+
+    .bank-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 40px;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .bank-header img {
+      width: 120px;
+      height: auto;
+      max-width: 100%;
+    }
+
+    .bank-header h1 {
+      font-size: 36px;
+      color: white; /* Changed to white for contrast against background */
+      margin: 0;
+      text-transform: capitalize;
+      letter-spacing: 1px;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); /* Added shadow for readability */
+    }
+
+    .bank-header .hindi-title {
+      font-size: 24px;
+      color: white; /* Changed to white for contrast */
+      margin: 5px 0 0;
+      font-family: 'Noto Sans Devanagari', sans-serif;
+    }
+
+    .sub-heading {
+      font-style: italic;
+      font-size: 18px;
+      color: white; /* Changed to white for contrast */
+      margin-top: 4px;
+    }
+
+    .welcome-box {
+      margin-top: 50px;
+      background: rgba(255, 255, 255, 0.9); /* Semi-transparent white box */
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 500px;
+    }
+
+    .welcome-box h2 {
+      font-size: 28px;
+      color: #333;
+      margin-bottom: 15px;
+    }
+
+    .welcome-box p {
+      font-size: 18px;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    .nav-links {
+      margin-top: 20px;
+    }
+
+    .nav-links a {
+      margin: 0 15px;
+      color: #007BFF;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bank-header">
+    <img src="images/iob-logo.png" alt="Indian Overseas Bank Official Logo" />
+    <div>
+      <h1>Indian Overseas Bank</h1>
+      <p class="hindi-title">भारतीय ओवरसीज बैंक</p>
+      <p class="sub-heading">Good people to grow with</p>
+    </div>
+  </div>
+
+  <div class="welcome-box">
+    <h2>Welcom
